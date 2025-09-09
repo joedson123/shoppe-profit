@@ -54,7 +54,7 @@ A aplicação usa por padrão a URL de redirecionamento `http://localhost:8501/c
 
 1. Ao hospedar no GitHub Pages, configure sua URL de redirecionamento como:
    ```
-   REDIRECT_URL=https://seu-usuario.github.io/shopee-profit-app/callback
+   REDIRECT_URL=https://joedson123.github.io/shoppe-profit/callback
    ```
 
 2. Certifique-se de registrar exatamente a mesma URL no painel de desenvolvedor da Shopee.
